@@ -1,0 +1,23 @@
+<html>
+<head>
+    <title>Video</title>
+</head>
+<body>
+
+<video id="myVideo" controls autoplay width="640">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+</video>
+
+<script>
+const video = document.getElementById("myVideo");
+
+// Rickroll the viewer after 15 seconds
+video.addEventListener("timeupdate", () => {
+    if (video.currentTime >= 6) { // after 6 seconds
+        window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+    }
+});
+</script>
+
+</body>
+</html>
